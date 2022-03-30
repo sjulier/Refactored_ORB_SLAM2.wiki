@@ -2,11 +2,6 @@
 
 `sudo apt-get install cmake build-essential libeigen3-dev libboost-dev libopencv-dev libglew-dev`
 
-
-
-**if got boost_filesystem version problem when build ORB-SLAM2, you also need to run**
-`sudo apt install  libboost-filesystem1.71-dev`
-
 And then clone and compile:
 
 go to your favorite directory (Home directory is not a good idea)
@@ -16,6 +11,11 @@ go to your favorite directory (Home directory is not a good idea)
 `./build.sh`
 
 ## Possible Issues and fixes
+
+**if got boost_filesystem version problem when build ORB-SLAM2, you also need to run**
+`sudo apt install  libboost-filesystem1.71-dev`
+
+
 
 **CMAKE_CXX_COMPILER broken:**
 try
