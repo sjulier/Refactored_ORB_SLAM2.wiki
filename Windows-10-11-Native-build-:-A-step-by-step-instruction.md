@@ -1,3 +1,7 @@
+Warning: As vcpkg will compile dependencies from Source, this approach will take very long. More than 1 hour on my laptop.
+If you are on Windows 11 and with latest update, please use WSLg: https://github.com/sjulier/Refactored_ORB_SLAM2/wiki/For-Windows-11-Users-to-use-WSL2--and-Ubuntu
+If you are on Windows 10, a virtual machine (e.g Virtual Box) should be faster for the whole process.
+
 List of things to install:
 
 1. Install visual studio 2019, git and cmake
