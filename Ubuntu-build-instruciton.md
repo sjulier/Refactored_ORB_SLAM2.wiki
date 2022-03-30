@@ -1,41 +1,21 @@
-sudo apt update
+`sudo apt update
 
-## INSTALL CMAKE if this is your first time using WSL 
-sudo apt-get update
-sudo apt-get install apt-transport-https ca-certificates gnupg software-properties-common wget
+`sudo apt-get install cmake build-essential libeigen3-dev libboost-dev libopencv-dev libglew-dev`
 
-wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | sudo apt-key add -
 
-sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'
-sudo apt-get update
 
-sudo apt-get install cmake
-
-## INSTALL Eigen3
-sudo apt-get install libeigen3-dev
-
-## INSTALL Boost
-sudo apt-get install libboost-dev
 ### if got boost_filesystem version problem when build ORB-SLAM2, you also need to run
-sudo apt install  libboost-filesystem1.71-dev
+`sudo apt install  libboost-filesystem1.71-dev`
 
-## INSTALL Opencv
-sudo apt-get install libopencv-dev
+And then clone and compile:
 
-## INSTALL Pangolin
-### Go to any directory you want e.g. cd ~ to home dir
-git clone https://github.com/stevenlovegrove/Pangolin.git
-cd Pangolin
-mkdir build
-cd build
-cmake ..
+go to your favorite directory (Home directory is not a good idea)
 
-### If got Pangolin build error: Could not find GLEW
-### INSTALL GLEW
-sudo apt-get install libglew-dev
-### then recompile Pangolin
+`git clone https://github.com/sjulier/Refactored_ORB_SLAM2.git`
+`cd Refactored_ORB_SLAM2`
+`./build.sh`
 
-# Possible Issues
+# Possible Issues and fixes
 
 ## CMAKE_CXX_COMPILER broken
 ### try
