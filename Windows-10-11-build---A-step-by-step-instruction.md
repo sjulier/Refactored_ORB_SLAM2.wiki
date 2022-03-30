@@ -1,5 +1,3 @@
-## Windows 10 build - A step by step instruction:
-
 List of things to install:
 
 1. Install visual studio 2019, git and cmake
