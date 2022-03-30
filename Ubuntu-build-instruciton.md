@@ -15,17 +15,17 @@ go to your favorite directory (Home directory is not a good idea)
 `cd Refactored_ORB_SLAM2`
 `./build.sh`
 
-# Possible Issues and fixes
+## Possible Issues and fixes
 
-## CMAKE_CXX_COMPILER broken
-### try
-sudo apt-get update
-sudo apt-get install -y build-essential
-### if not work
+**CMAKE_CXX_COMPILER broken:**
+try
+`sudo apt-get update`
+`sudo apt-get install -y build-essential`
+if not work
 install g++ or other C++ compiler
 
 
-## If you have an error such that: Could NOT find OpenGL
-sudo apt-get install libgl1-mesa-dev
-## For an error, such that: Could NOT find OpenGL (missing: EGL)
-sudo apt-get install libegl1-mesa-dev
+**If you have an error such that: Could NOT find OpenGL**
+`sudo apt-get install libgl1-mesa-dev`
+**For an error, such that: Could NOT find OpenGL (missing: EGL)**
+`sudo apt-get install libegl1-mesa-dev`
