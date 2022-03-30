@@ -1,5 +1,3 @@
-# For Windows 11 Users to use WSL2  and Ubuntu
-
 This is for those on Windows 11 and with the latest updates installed Only. And have sufficient Storage and RAM for hosting a virtual machine.
 
 If you are on Windows 10 and want to use a similar approach then you will have to configure a separate Xserver setup.
