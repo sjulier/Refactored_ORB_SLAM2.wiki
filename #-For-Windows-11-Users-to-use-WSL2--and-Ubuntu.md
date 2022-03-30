@@ -12,3 +12,4 @@ https://github.com/microsoft/wslg
 
 Then follow the instructions for building in Ubuntu.
 
+https://github.com/sjulier/Refactored_ORB_SLAM2/wiki/Ubuntu-build-instruciton
