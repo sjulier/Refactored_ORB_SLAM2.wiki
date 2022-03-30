@@ -4,7 +4,7 @@
 
 
 
-### if got boost_filesystem version problem when build ORB-SLAM2, you also need to run
+**if got boost_filesystem version problem when build ORB-SLAM2, you also need to run**
 `sudo apt install  libboost-filesystem1.71-dev`
 
 And then clone and compile:
