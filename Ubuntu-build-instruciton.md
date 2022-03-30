@@ -1,3 +1,7 @@
+Note that Ubuntu 16 is not supported, please contact us separately if you need help.
+
+
+
 `sudo apt update
 
 `sudo apt-get install cmake build-essential libeigen3-dev libboost-dev libopencv-dev libglew-dev`
