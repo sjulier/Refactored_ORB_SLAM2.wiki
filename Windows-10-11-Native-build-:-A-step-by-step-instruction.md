@@ -42,3 +42,11 @@ List of things to install:
       1. Wait for error message when run Build.bat in Refactored_ORB_SLAM2 folder.
       2. If you are using x64 system, it should be VCPKG_DEFAULT_TRIPLET
       3. !["add VCPKG_DEFAULT_TRIPLET path to environmental variable"](https://raw.githubusercontent.com/sjulier/Refactored_ORB_SLAM2/main/Doc/VCPKG_DEFAULT_TRIPLET.png " add VCPKG_DEFAULT_TRIPLET to environmental variable")
+4. Restart Powershell or CMD to make the changes of the environmental variable to take effect.
+
+
+Then compile the code:
+* `git clone https://github.com/sjulier/Refactored_ORB_SLAM2.git`
+* `cd Refactored_ORB_SLAM2`
+* `./Build.bat`
+
