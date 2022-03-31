@@ -4,6 +4,7 @@ Welcome to the Refactored_ORB_SLAM2 wiki!
 * If you are on Ubuntu: 
 
 https://github.com/sjulier/Refactored_ORB_SLAM2/wiki/Ubuntu-build-instruciton
+
 Note that we are only supporting Ubuntu 18 and 20, not 16. Contact us separately if you are on 16.
 
 * If you are on Mac:
