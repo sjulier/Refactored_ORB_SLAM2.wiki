@@ -12,7 +12,7 @@ go to your favorite directory (Home directory is not a good idea)
 
 `git clone https://github.com/sjulier/Refactored_ORB_SLAM2.git`
 `cd Refactored_ORB_SLAM2`
-`./build.sh`
+`./Build.sh`
 
 ## Possible Issues and fixes
 
