@@ -6,7 +6,9 @@ List of things to install:
 
 1. Install visual studio 2019, git and cmake
    1. If you have installed Unity before, then it's very likely that you already have visual studio installed.
-   2. For cmake:
+   2. For cmake integrated directly in Visual Studio:
+      1. Follow the instructions to install the CMake tools for Windows at https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170
+   2. For standalone cmake:
       1. https://cmake.org/download/
       2. add CMake to environmental PATH in installation selection. 
       3. ![ select "add CMake to environmental PATH"](https://raw.githubusercontent.com/sjulier/Refactored_ORB_SLAM2/main/Doc/cmake.png " add CMake to environmental PATH")
