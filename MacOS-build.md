@@ -26,4 +26,4 @@ List of things to install:
 4. Restart terminal
 5. `git clone https://github.com/sjulier/Refactored_ORB_SLAM2.git`
 6. `cd Refactored_ORB_SLAM2`
-7. `./build.sh`
+7. `./Build.sh`
