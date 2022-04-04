@@ -50,3 +50,10 @@ Then compile the code:
 * `cd Refactored_ORB_SLAM2`
 * `./Build.bat`
 
+Once the compilation is finished, the executable should be placed at:
+
+`./Install/bin`
+
+Please use the command line to run the executables with the argument passed in rather than double click on the exe file.
+
+
