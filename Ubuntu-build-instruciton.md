@@ -4,7 +4,7 @@ Note that Ubuntu 16 is not supported, please contact us separately if you need h
 
 `sudo apt update
 
-`sudo apt-get install cmake build-essential libeigen3-dev libboost-dev libopencv-dev libglew-dev`
+`sudo apt-get install cmake build-essential libeigen3-dev libboost-dev libboost-filesystem-dev libopencv-dev libglew-dev`
 
 And then clone and compile:
 
